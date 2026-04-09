@@ -1,0 +1,18 @@
+IND  - India                 -> https://client.ind.freefiremobile.com
+BR   - Brazil                -> https://client.us.freefiremobile.com
+US   - United States         -> https://client.us.freefiremobile.com
+SAC  - South America         -> https://client.us.freefiremobile.com
+NA   - North America         -> https://client.us.freefiremobile.com
+EU   - Europe                -> https://clientbp.ggblueshark.com
+ME   - Middle East (MENA)    -> https://clientbp.ggblueshark.com
+ID   - Indonesia             -> https://clientbp.ggblueshark.com
+TH   - Thailand              -> https://clientbp.ggblueshark.com
+VN   - Vietnam               -> https://clientbp.ggblueshark.com
+SG   - Singapore             -> https://clientbp.ggwhitehawk.com
+BD   - Bangladesh            -> https://clientbp.ggwhitehawk.com
+PK   - Pakistan              -> https://clientbp.ggblueshark.com
+MY   - Malaysia              -> https://clientbp.ggblueshark.com
+PH   - Philippines          -> https://clientbp.ggblueshark.com
+RU   - Russia                -> https://clientbp.ggblueshark.com
+AFR  - Africa (if present)   -> https://clientbp.ggblueshark.com
+(other/unknown)              -> https://clientbp.ggblueshark.com
